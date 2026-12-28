@@ -1,11 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ehab Shaker - Senior .NET Developer and Backend Engineer">
-<title>Ehab Shaker | Technical Portfolio</title>
+<meta name="description" content="Ehab Shaker — Senior .NET Backend Engineer and Technical Team Lead specializing in enterprise systems, government integrations, workflows, and reliable backend services.">
+<meta name="theme-color" content="#14283f">
+<meta property="og:title" content="Ehab Shaker | Senior .NET Backend Engineer & Technical Team Lead">
+<meta property="og:description" content="Portfolio of Ehab Shaker, Senior .NET Backend Engineer and Technical Team Lead.">
+<meta property="og:type" content="website">
+<title>Ehab Shaker | Senior .NET Backend Engineer &amp; Technical Team Lead</title>
 
 <style>
 :root {
@@ -17,11 +20,8 @@
     --pale: #eef3f8;
     --line: #d8e0e8;
 }
-
 * { box-sizing: border-box; }
-
 html { scroll-behavior: smooth; }
-
 body {
     margin: 0;
     background: #f4f7fa;
@@ -29,27 +29,31 @@ body {
     font-family: "Segoe UI", Arial, sans-serif;
     line-height: 1.65;
 }
-
-.container {
-    width: min(1050px, calc(100% - 36px));
-    margin: auto;
-}
-
-a {
-    color: var(--blue);
-    text-decoration: none;
-}
-
+.container { width: min(1050px, calc(100% - 36px)); margin: auto; }
+a { color: var(--blue); text-decoration: none; }
 a:hover { text-decoration: underline; }
+button, .button { font: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 27px; }
+.button { display: inline-block; border-radius: 7px; padding: 10px 16px; font-weight: 700; font-size: 14px; text-decoration: none !important; }
+.button.primary { background: var(--teal); color: white; }
+.button.primary:hover { background: #117e80; }
+.button.secondary { border: 1px solid #7890a7; color: white; }
+.button.secondary:hover { background: rgba(255,255,255,.1); }
+.snapshot { margin-top: 22px; }
+.snapshot strong { color: var(--navy); }
+.leadership-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.leadership-list .tile { min-height: 100%; }
+@media(max-width:700px) { .leadership-list { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
 
 /* Header */
-
 header {
     background: var(--navy);
     color: white;
     padding: 75px 0 60px;
 }
-
 .eyebrow {
     color: var(--teal);
     font-size: 13px;
@@ -57,31 +61,14 @@ header {
     letter-spacing: 3px;
     text-transform: uppercase;
 }
-
 header h1 {
     font-size: clamp(38px, 6vw, 65px);
     line-height: 1.1;
     margin: 12px 0;
 }
-
-.role {
-    color: #d7e2ee;
-    font-size: 18px;
-}
-
-.intro {
-    max-width: 760px;
-    color: #e8eef5;
-    margin-top: 25px;
-}
-
-.metrics {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 30px;
-}
-
+.role { color: #d7e2ee; font-size: 18px; }
+.intro { max-width: 760px; color: #e8eef5; margin-top: 25px; }
+.metrics { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .metric {
     border: 1px solid #496078;
     border-radius: 7px;
@@ -90,7 +77,6 @@ header h1 {
 }
 
 /* Navigation */
-
 nav {
     background: white;
     border-bottom: 1px solid var(--line);
@@ -98,7 +84,6 @@ nav {
     top: 0;
     z-index: 10;
 }
-
 nav .container {
     display: flex;
     gap: 22px;
@@ -107,22 +92,11 @@ nav .container {
     padding-top: 14px;
     padding-bottom: 14px;
 }
-
-nav a {
-    color: var(--navy);
-    font-size: 14px;
-    font-weight: 600;
-}
+nav a { color: var(--navy); font-size: 14px; font-weight: 600; }
 
 /* Main sections */
-
 main { padding: 40px 0 65px; }
-
-section {
-    margin-bottom: 25px;
-    scroll-margin-top: 75px;
-}
-
+section { margin-bottom: 25px; scroll-margin-top: 75px; }
 .panel {
     background: white;
     border: 1px solid var(--line);
@@ -130,7 +104,6 @@ section {
     padding: 30px;
     box-shadow: 0 4px 18px rgba(20,40,63,.035);
 }
-
 .section-label {
     color: var(--teal);
     font-size: 12px;
@@ -138,50 +111,26 @@ section {
     letter-spacing: 2px;
     text-transform: uppercase;
 }
-
 h2 {
     color: var(--navy);
     font-size: 27px;
     line-height: 1.25;
     margin: 5px 0 15px;
 }
-
-h3 {
-    color: var(--blue);
-    font-size: 17px;
-    margin: 23px 0 8px;
-}
-
+h3 { color: var(--blue); font-size: 17px; margin: 23px 0 8px; }
 p { margin: 0 0 12px; }
-
-ul {
-    padding-left: 22px;
-    margin: 8px 0 15px;
-}
-
+ul { padding-left: 22px; margin: 8px 0 15px; }
 li { margin: 6px 0; }
-
-.rule {
-    height: 1px;
-    background: var(--line);
-    margin: 20px 0;
-}
+.rule { height: 1px; background: var(--line); margin: 20px 0; }
 
 /* Project information */
-
 .project-meta {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 12px;
     margin: 20px 0;
 }
-
-.meta {
-    background: var(--pale);
-    border-radius: 7px;
-    padding: 12px 14px;
-}
-
+.meta { background: var(--pale); border-radius: 7px; padding: 12px 14px; }
 .meta strong {
     display: block;
     color: var(--navy);
@@ -189,16 +138,8 @@ li { margin: 6px 0; }
     text-transform: uppercase;
     margin-bottom: 3px;
 }
-
 .meta span { font-size: 14px; }
-
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 14px 0;
-}
-
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
 .tag {
     background: var(--pale);
     border: 1px solid var(--line);
@@ -208,7 +149,6 @@ li { margin: 6px 0; }
     color: var(--navy);
     font-weight: 600;
 }
-
 .callout {
     background: var(--pale);
     border-left: 4px solid var(--teal);
@@ -218,50 +158,74 @@ li { margin: 6px 0; }
     color: var(--navy);
     font-weight: 600;
 }
-
-/* Overview cards */
-
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     gap: 14px;
 }
-
 .tile {
     border: 1px solid var(--line);
     border-radius: 8px;
     padding: 17px;
     background: white;
 }
+.tile strong { display: block; color: var(--navy); margin-bottom: 6px; }
 
-.tile strong {
-    display: block;
-    color: var(--navy);
-    margin-bottom: 6px;
+/* Recognition */
+.recognition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 25px;
+}
+.recognition-card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+}
+.certificate-preview {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    color: var(--blue);
+    font-weight: 600;
+}
+.certificate-preview:hover { background: #e2e8f0; }
+.recognition-info { padding: 20px; }
+.recognition-info h3 { margin: 0 0 8px; }
+.recognition-info p { margin: 0 0 14px; color: var(--muted); }
+.recognition-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 13px;
+    color: var(--muted);
 }
 
 /* Footer */
-
 footer {
     background: var(--navy);
     color: #d8e2ed;
     padding: 25px 0;
     font-size: 14px;
 }
-
 footer .container {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 12px;
 }
-
+@media(max-width:700px) {
+    .recognition-grid { grid-template-columns: 1fr; }
+}
 @media(max-width:600px) {
     header { padding: 50px 0 42px; }
     .panel { padding: 21px; }
     nav .container { gap: 17px; }
 }
-
 @media print {
     body { background: white; }
     nav { display: none; }
@@ -269,624 +233,407 @@ footer .container {
     header .role, header .intro { color: var(--ink); }
     .panel { box-shadow: none; }
 }
-
-
-.recognition-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  margin-top: 30px;
-}
-
-.recognition-card {
-  border: 1px solid var(--border-color, #e2e8f0);
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--card-bg, #fff);
-}
-
-.certificate-preview {
-  min-height: 150px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #f1f5f9;
-  color: #1e40af;
-  font-weight: 600;
-}
-
-.certificate-preview:hover {
-  background: #e2e8f0;
-}
-
-.recognition-info {
-  padding: 20px;
-}
-
-.recognition-info h3 {
-  margin: 0 0 8px;
-}
-
-.recognition-info p {
-  margin: 0 0 14px;
-  color: var(--text-secondary, #64748b);
-}
-
-.recognition-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  font-size: 13px;
-  color: var(--text-secondary, #64748b);
-}
-
-@media (max-width: 700px) {
-  .recognition-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
 </style>
 </head>
 
 <body>
-
 <header id="top">
 <div class="container">
-
-    <div class="eyebrow">Technical Portfolio</div>
-
     <h1>Ehab Shaker</h1>
-
-    <div class="role">
-        Senior .NET Developer |
-        Backend Engineer |
-        Technical Team Lead
-    </div>
-
+    <div class="role">Senior .NET Backend Engineer | Technical Team Lead</div>
     <p class="intro">
-        I build backend applications and enterprise systems,
-        translating business requirements into maintainable
-        services, workflows, integrations, and data-driven solutions.
-        This portfolio presents selected systems and the engineering
-        work behind them.
+        I design and deliver enterprise and government backend systems, translating
+        complex business requirements into maintainable APIs, workflows, integrations,
+        and reliable background services. I combine hands-on engineering with technical
+        leadership, code review, mentoring, and solution design.
     </p>
-
     <div class="metrics">
         <div class="metric">15+ Years of Experience</div>
-        <div class="metric">Team Leadership: 5–10 Developers</div>
-        <div class="metric">Enterprise & Government Systems</div>
+        <div class="metric">Backend &amp; System Design</div>
+        <div class="metric">Technical Leadership</div>
+        <div class="metric">Enterprise &amp; Government Systems</div>
     </div>
-
+    <div class="hero-actions">
+        <a class="button primary" href="#contact">Let's Connect</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/ehab-shaker/" target="_blank" rel="noopener">View LinkedIn ↗</a>
+    </div>
 </div>
 </header>
 
-<nav>
+<nav aria-label="Primary navigation">
 <div class="container">
-    <a href="#overview">Overview</a>
+    <a href="#overview">Profile</a>
+    <a href="#snapshot">Snapshot</a>
     <a href="#industrial">Industrial Platform</a>
-    <a href="#video">Video Conference</a>
-    <a href="#cooperation">International Cooperation</a>
+    <a href="#cooperation">Confidential Project</a>
     <a href="#enotary">E-Notary</a>
     <a href="#notification">Notification System</a>
+    <a href="#video">Video Conference</a>
+	<a href="#leadership">Leadership</a>
     <a href="#approach">Approach</a>
-    <a href="#contact">Contact</a>
+    <a href="#recognition">Recognition</a>
+    <!--<a href="#contact">Contact</a>-->
 </div>
 </nav>
 
 <main class="container">
 
 <!-- OVERVIEW -->
-
 <section id="overview" class="panel">
-
     <div class="section-label">Overview</div>
     <h2>Selected Engineering Work</h2>
-
     <p>
-        This portfolio focuses on selected project experience
-        rather than repeating the employment history and full
-        skills inventory in the accompanying CV.
+        A selection of projects showcasing my experience in backend development,
+        application design, system integration, and technical delivery.
     </p>
-
     <div class="grid">
-
         <div class="tile">
             <strong>Backend Development</strong>
-            .NET / ASP.NET Core Web API, C#, Java,
-            REST APIs and service integrations.
+            .NET / ASP.NET Core Web API, C#, Java, REST APIs, and service integrations.
         </div>
-
         <div class="tile">
             <strong>Application Design</strong>
-            Clean Architecture, workflow-driven systems,
-            object-oriented design and design patterns.
+            Clean Architecture, workflow-driven systems, object-oriented design, and design patterns.
         </div>
-
         <div class="tile">
-            <strong>Data & Integration</strong>
-            SQL Server, Oracle, external APIs,
-            payment gateway integration and notifications.
+            <strong>Data &amp; Integration</strong>
+            SQL Server, Oracle, external APIs, government system integration, payment gateways, and messaging.
         </div>
-
         <div class="tile">
-            <strong>Technical Delivery</strong>
-            Requirements analysis, code review,
-            team coordination, testing and deployment.
+            <strong>Technical Leadership &amp; Delivery</strong>
+            Requirements analysis, task planning, code reviews, mentoring, testing, and deployment.
         </div>
+    </div>
+</section>
 
+<!-- PROFESSIONAL SNAPSHOT -->
+<section id="snapshot" class="panel">
+    <div class="section-label">Professional Snapshot</div>
+    <h2>What I Bring to Engineering Teams</h2>
+    <p>
+        I combine practical backend development with system design and technical delivery.
+        My work focuses on turning complex business processes into secure, maintainable,
+        and reliable software that can integrate with surrounding systems.
+    </p>
+    <div class="grid snapshot">
+        <div class="tile"><strong>Hands-on Engineering</strong>Design and implementation of APIs, workflows, persistence, background services, and integrations.</div>
+        <div class="tile"><strong>Technical Ownership</strong>Requirements analysis, solution design, implementation decisions, code reviews, and troubleshooting.</div>
+        <div class="tile"><strong>Reliable Integrations</strong>Bidirectional communication, authentication, retries, message tracking, and external system boundaries.</div>
+        <div class="tile"><strong>Team Enablement</strong>Task coordination, mentoring, technical guidance, and support for consistent delivery.</div>
+    </div>
+</section>
+
+<section id="industrial" class="panel">
+    <div class="section-label">Featured Project 01</div>
+    <h2>Industrial Opportunities Management System</h2>
+    <p><strong>UAE Ministry of Industry</strong></p>
+    <div class="project-meta">
+        <div class="meta"><strong>Role</strong><span>Independent Backend Design &amp; Development</span></div>
+        <div class="meta"><strong>Platform</strong><span>.NET 10 / ASP.NET Core Web API</span></div>
+        <div class="meta"><strong>Database</strong><span>SQL Server</span></div>
+    </div>
+
+    <h3>Business Context</h3>
+    <p>
+        A platform for managing industrial opportunities and their participation lifecycle,
+        including opportunity creation, review, publication, evaluation, and outcome management.
+    </p>
+
+    <h3>Design &amp; Implementation</h3>
+    <ul>
+        <li>Independently designed and developed the complete backend solution, from initial project setup in Visual Studio through full code implementation.</li>
+        <li>Analyzed the business requirements document and translated its conceptual specifications into technical design, application workflows, and implementation logic.</li>
+        <li>Structured the solution using Clean Architecture, separating Web API, Application, Infrastructure, and Domain layers.</li>
+        <li>Implemented application request handling with MediatR and request validation with FluentValidation.</li>
+        <li>Modeled the opportunity lifecycle using the State Pattern, encapsulating state-specific business rules and controlling valid workflow transitions.</li>
+        <li>Integrated authentication through the MOIAT Single Sign-On JWT flow.</li>
+        <li>Implemented SQL Server persistence using ULID identifiers stored as <code>char(26)</code>.</li>
+        <li>Used Serilog for logging, Quartz for scheduling, and Scrutor for dependency registration.</li>
+    </ul>
+
+    <h3>Opportunity Lifecycle</h3>
+    <div class="tags">
+        <span class="tag">Create</span><span class="tag">Draft</span><span class="tag">Review</span>
+        <span class="tag">Published</span><span class="tag">Evaluation</span>
+        <span class="tag">Awarded</span><span class="tag">Rejected</span><span class="tag">Closed</span>
+        <span class="tag">State Pattern</span>
+    </div>
+    <p>
+        The workflow was modeled as a state-driven lifecycle. Each state defines its permitted
+        actions and valid transitions, from initial creation and review to publication,
+        evaluation, and final outcomes.
+    </p>
+    <div class="callout">
+        Technology: .NET 10 · ASP.NET Core Web API · SQL Server · Clean Architecture ·
+        MediatR · FluentValidation · JWT SSO · Serilog · Quartz · Scrutor
+    </div>
+</section>
+
+<section id="cooperation" class="panel">
+    <div class="section-label">Featured Project 02</div>
+    <h2>Confidential Project (Name Undisclosed)</h2>
+    <p><strong>UAE Ministry of Justice</strong></p>
+    <div class="project-meta">
+        <div class="meta"><strong>Role</strong><span>System Design &amp; Core Backend Development</span></div>
+        <div class="meta"><strong>Platform</strong><span>.NET Core 3.1 · ASP.NET Core Web API</span></div>
+        <div class="meta"><strong>Database</strong><span>SQL Server</span></div>
+        <div class="meta"><strong>Integration</strong><span>REST APIs · JSON · Government Service Bus (GSB)</span></div>
+    </div>
+
+    <h3>System Context</h3>
+<p>
+    A confidential government project involving technical integration
+    between the UAE Ministry of Justice and other government entities,
+    including the UAE Public Prosecution and the UAE Ministry of Foreign Affairs.
+</p>
+
+    <h3>System Design &amp; Core Development</h3>
+    <ul>
+        <li>Designed and developed the core system from scratch, taking end-to-end responsibility for its backend design and implementation.</li>
+        <li>Translated the system requirements into application workflows, core business logic, and backend functionality.</li>
+        <li>Collaborated with other developers on supporting components, including parts of the administration dashboard.</li>
+    </ul>
+
+    <h3>Government System Integration</h3>
+<ul>
+    <li>Designed and implemented bidirectional REST API integrations using JSON for data exchange between government entities.</li>
+    <li>Implemented direct integration with the UAE Public Prosecution and GSB-mediated integration with the UAE Ministry of Foreign Affairs.</li>
+    <li>Designed the integration workflows, data structures, and bidirectional communication handling.</li>
+    <li>Implemented separate authentication mechanisms for the GSB platform and the Ministry of Foreign Affairs, using username/password authentication for GSB and token-based authentication for the external entity.</li>
+</ul>
+
+    <h3>Event-Driven Integration Processing</h3>
+    <ul>
+        <li>Used MediatR Notifications to capture business events requiring external communication and register the information needed for subsequent processing.</li>
+        <li>Applied the Transactional Outbox Pattern to persist integration messages for background processing.</li>
+        <li>Implemented an ASP.NET Core Background Service to read pending Outbox records and execute the required integration actions asynchronously.</li>
+        <li>Implemented automatic retries and message status tracking to manage delivery failures and monitor processing progress.</li>
+    </ul>
+
+    <div class="callout">
+        Engineering focus: bidirectional government integration, GSB connectivity,
+        layered authentication, event-driven processing, and reliable message delivery.
+    </div>
+    <div class="tags">
+        <span class="tag">.NET Core 3.1</span><span class="tag">REST APIs</span>
+        <span class="tag">JSON</span><span class="tag">GSB</span>
+        <span class="tag">MediatR Notifications</span><span class="tag">Transactional Outbox</span>
+        <span class="tag">Background Service</span><span class="tag">SQL Server</span>
+    </div>
+</section>
+
+<section id="enotary" class="panel">
+    <div class="section-label">Featured Project 03</div>
+    <h2>E-Notary System</h2>
+    <p><strong>UAE Ministry of Justice</strong></p>
+    <div class="project-meta">
+        <div class="meta"><strong>Role</strong><span>Backend Developer</span></div>
+        <div class="meta"><strong>Technology</strong><span>.NET Core 3.1 · SQL Server</span></div>
+    </div>
+
+    <h3>System Context</h3>
+    <p>
+        An electronic notarization platform built around configurable workflows.
+        Different notarial services can require different stages and approval paths.
+    </p>
+
+    <h3>Backend Contributions</h3>
+    <ul>
+        <li>Developed backend functionality using .NET Core 3.1 and SQL Server.</li>
+        <li>Implemented configurable workflow stages and service-specific process requirements.</li>
+        <li>Implemented role-based operations and approval notifications.</li>
+        <li>Worked on PDF generation and integration with an external payment gateway.</li>
+        <li>Contributed to deployment, database monitoring, and optimization.</li>
+    </ul>
+    <div class="callout">
+        Engineering focus: configurable business workflows that accommodate
+        different service requirements and approval paths.
+    </div>
+</section>
+
+<section id="notification" class="panel">
+    <div class="section-label">Featured Project 04</div>
+    <h2>Notification System</h2>
+    <p><strong>Multi-channel Messaging Service</strong></p>
+    <div class="project-meta">
+        <div class="meta"><strong>Role</strong><span>Backend Developer &amp; System Designer</span></div>
+        <div class="meta"><strong>Platform</strong><span>Spring Boot</span></div>
+        <div class="meta"><strong>Database</strong><span>SQL Server</span></div>
+        <div class="meta"><strong>Design</strong><span>Outbox · Observer · strategy · Factory</span></div>
+    </div>
+
+    <h3>System Context</h3>
+    <p>
+        A notification service designed to deliver messages through multiple channels
+        using provider-specific integrations.
+    </p>
+
+    <h3>Implementation Highlights</h3>
+    <ul>
+        <li>Applied the Outbox Pattern to support message processing.</li>
+        <li>Used Observer, Proxy, and Factory patterns in the notification design.</li>
+        <li>Supported Email, SMS, Firebase Cloud Messaging, WhatsApp, and in-app notifications.</li>
+        <li>Separated channel and provider responsibilities to keep integrations independently manageable.</li>
+    </ul>
+    <div class="tags">
+        <span class="tag">Email</span><span class="tag">SMS</span><span class="tag">FCM</span>
+        <span class="tag">WhatsApp</span><span class="tag">In-app</span>
+    </div>
+</section>
+
+<section id="video" class="panel">
+    <div class="section-label">Featured Project 05</div>
+    <h2>Video Conference Solution</h2>
+    <p><strong>UAE Ministry of Justice</strong></p>
+    <div class="project-meta">
+        <div class="meta"><strong>Role</strong><span>Backend Developer</span></div>
+        <div class="meta"><strong>Technology</strong><span>.NET Core 6 · Oracle</span></div>
+    </div>
+
+    <h3>System Context</h3>
+    <p>
+        A meeting and event coordination solution supporting video-conference activities
+        and integration with the UAE Public Prosecution.
+    </p>
+
+    <h3>Backend Contributions</h3>
+    <ul>
+        <li>Developed backend functionality for managing events and meetings.</li>
+        <li>Implemented meeting invitations and calendar integration.</li>
+        <li>Implemented availability lookup based on defined criteria.</li>
+        <li>Integrated the solution directly with the UAE Public Prosecution.</li>
+    </ul>
+    <div class="callout">
+        Engineering focus: meeting coordination workflows and direct integration
+        with another government system.
     </div>
 </section>
 
 <!-- PROJECT 1 -->
 
-<section id="industrial" class="panel">
-
-    <div class="section-label">Case Study 01</div>
-    <h2>Industrial Opportunities Management System</h2>
-
-    <p><strong>UAE Ministry of Industry</strong></p>
-
-    <div class="project-meta">
-        <div class="meta">
-            <strong>Role</strong>
-            <span>Backend Development</span>
-        </div>
-        <div class="meta">
-            <strong>Platform</strong>
-            <span>.NET 10 / ASP.NET Core Web API</span>
-        </div>
-        <div class="meta">
-            <strong>Database</strong>
-            <span>SQL Server</span>
-        </div>
-    </div>
-
-    <h3>Business Context</h3>
-
-    <p>
-        A platform for managing industrial opportunities and
-        their participation lifecycle, including opportunity
-        creation, review, publication, evaluation and outcome
-        management.
-    </p>
-
-    <h3>Solution Structure</h3>
-
-    <ul>
-        <li>
-            Organized the application using Clean Architecture
-            layers: Web API, Application, Infrastructure and Domain.
-        </li>
-        <li>
-            Used MediatR to structure application requests and
-            handlers, with FluentValidation for request validation.
-        </li>
-        <li>
-            Integrated authentication through the MOIAT
-            single sign-on JWT flow.
-        </li>
-        <li>
-            Used SQL Server for persistence and ULID identifiers
-            stored as char(26).
-        </li>
-        <li>
-            Included Serilog for logging, Quartz for scheduling
-            and Scrutor for dependency registration.
-        </li>
-    </ul>
-
-    <h3>Opportunity Lifecycle</h3>
-
-    <div class="tags">
-        <span class="tag">Create</span>
-        <span class="tag">Draft</span>
-        <span class="tag">Review</span>
-        <span class="tag">Published</span>
-        <span class="tag">Evaluation</span>
-        <span class="tag">Awarded</span>
-        <span class="tag">Rejected</span>
-        <span class="tag">Closed</span>
-    </div>
-
-    <p>
-        The workflow uses explicit states to represent the
-        opportunity's progression through business stages,
-        from initial creation through review and publication
-        to evaluation and final outcomes.
-    </p>
-
-    <h3>Engineering Focus</h3>
-
-    <ul>
-        <li>
-            Separation of domain rules, application logic,
-            API endpoints and infrastructure concerns.
-        </li>
-        <li>
-            Role-aware access for stakeholder categories including
-            administrators, manufacturers, reviewers and other
-            participants.
-        </li>
-        <li>
-            Explicit lifecycle states to represent the opportunity's
-            progression through business stages.
-        </li>
-    </ul>
-
-    <div class="callout">
-        Technology: .NET 10 · ASP.NET Core Web API · SQL Server ·
-        Clean Architecture · MediatR · FluentValidation ·
-        JWT SSO · Serilog · Quartz
-    </div>
-
-</section>
 
 <!-- PROJECT 2 -->
 
-<section id="video" class="panel">
-
-    <div class="section-label">Case Study 02</div>
-    <h2>Video Conference Solution</h2>
-
-    <p><strong>UAE Ministry of Justice</strong></p>
-
-    <div class="project-meta">
-        <div class="meta">
-            <strong>Role</strong>
-            <span>Backend Developer</span>
-        </div>
-        <div class="meta">
-            <strong>Period</strong>
-            <span>January 2023 – September 2023</span>
-        </div>
-        <div class="meta">
-            <strong>Technology</strong>
-            <span>.NET Core 6 · Oracle</span>
-        </div>
-    </div>
-
-    <h3>System Context</h3>
-
-    <p>
-        A meeting and event coordination solution supporting
-        video-conference activities and integration with the
-        UAE Public Prosecution.
-    </p>
-
-    <h3>Backend Contributions</h3>
-
-    <ul>
-        <li>Developed backend functionality for managing events and meetings.</li>
-        <li>Supported meeting invitations and calendar integration.</li>
-        <li>Implemented availability lookup based on defined criteria.</li>
-        <li>Worked with Oracle as the database platform.</li>
-        <li>Integrated the solution with the UAE Public Prosecution.</li>
-    </ul>
-
-    <div class="callout">
-        Engineering theme: coordinating meeting-related processes
-        while integrating with an external government entity.
-    </div>
-
-</section>
 
 <!-- PROJECT 3 -->
 
-<section id="cooperation" class="panel">
-
-    <div class="section-label">Case Study 03</div>
-    <h2>International Cooperation System</h2>
-
-    <p><strong>UAE Ministry of Justice</strong></p>
-
-    <div class="project-meta">
-        <div class="meta">
-            <strong>Role</strong>
-            <span>Backend Developer</span>
-        </div>
-        <div class="meta">
-            <strong>Technology</strong>
-            <span>.NET Core 3.1 · SQL Server</span>
-        </div>
-        <div class="meta">
-            <strong>Integration</strong>
-            <span>External Government APIs</span>
-        </div>
-    </div>
-
-    <h3>System Context</h3>
-
-    <p>
-        A government system supporting international cooperation
-        processes within the Ministry of Justice, with integrations
-        involving the UAE Ministry of Foreign Affairs and UAE
-        Public Prosecution.
-    </p>
-
-    <h3>Backend Contributions</h3>
-
-    <ul>
-        <li>
-            Developed backend capabilities for workflow handling,
-            user management, notifications, reporting and administration.
-        </li>
-        <li>
-            Worked on external-system integrations to support
-            information exchange between government entities.
-        </li>
-        <li>
-            Implemented the solution in a .NET Core 3.1 and
-            SQL Server environment.
-        </li>
-    </ul>
-
-    <div class="callout">
-        Engineering theme: backend services for multi-step
-        government processes and communication with external
-        public-sector systems.
-    </div>
-
-</section>
 
 <!-- PROJECT 4 -->
 
-<section id="enotary" class="panel">
-
-    <div class="section-label">Case Study 04</div>
-    <h2>E-Notary System</h2>
-
-    <p><strong>UAE Ministry of Justice</strong></p>
-
-    <div class="project-meta">
-        <div class="meta">
-            <strong>Role</strong>
-            <span>Backend Developer</span>
-        </div>
-        <div class="meta">
-            <strong>Period</strong>
-            <span>January 2021 – October 2022</span>
-        </div>
-        <div class="meta">
-            <strong>Technology</strong>
-            <span>.NET Core 3.1 · SQL Server</span>
-        </div>
-    </div>
-
-    <h3>System Context</h3>
-
-    <p>
-        An electronic notarization platform built around
-        configurable workflows. Different notarial services
-        can require different stages and approval paths.
-    </p>
-
-    <h3>Backend Contributions</h3>
-
-    <ul>
-        <li>Developed backend functionality using .NET Core 3.1 and SQL Server.</li>
-        <li>Supported configurable workflow stages and service-specific process requirements.</li>
-        <li>Implemented role-based operations and approval notifications.</li>
-        <li>Worked on PDF generation and integration with an external payment gateway.</li>
-        <li>Contributed to deployment and database monitoring and optimization.</li>
-    </ul>
-
-    <div class="callout">
-        Engineering theme: configurable business workflows
-        that accommodate different service requirements and
-        approval paths.
-    </div>
-
-</section>
 
 <!-- PROJECT 5 -->
 
-<section id="notification" class="panel">
 
-    <div class="section-label">Case Study 05</div>
-    <h2>Notification System</h2>
-
-    <p><strong>Multi-channel Messaging Service</strong></p>
-
-    <div class="project-meta">
-        <div class="meta">
-            <strong>Platform</strong>
-            <span>Spring Boot</span>
-        </div>
-        <div class="meta">
-            <strong>Database</strong>
-            <span>SQL Server</span>
-        </div>
-        <div class="meta">
-            <strong>Design</strong>
-            <span>Outbox · Observer · Proxy · Factory</span>
-        </div>
-    </div>
-
-    <h3>System Context</h3>
-
+<!-- TECHNICAL LEADERSHIP -->
+<section id="leadership" class="panel">
+    <div class="section-label">Technical Leadership</div>
+    <h2>How I Support Teams and Delivery</h2>
     <p>
-        A notification service designed to deliver messages
-        through multiple channels using provider-specific
-        integrations.
+        Alongside hands-on development, I support teams by connecting business requirements
+        with practical technical decisions and a consistent delivery process.
     </p>
-
-    <h3>Implementation Highlights</h3>
-
-    <ul>
-        <li>Applied the Outbox Pattern to support reliable message processing.</li>
-        <li>Used Observer, Proxy and Factory patterns in the notification design.</li>
-        <li>Supported Email, SMS, Firebase Cloud Messaging, WhatsApp and in-app notifications.</li>
-        <li>Separated channel and provider responsibilities to keep integrations independently manageable.</li>
-    </ul>
-
-    <div class="tags">
-        <span class="tag">Email</span>
-        <span class="tag">SMS</span>
-        <span class="tag">FCM</span>
-        <span class="tag">WhatsApp</span>
-        <span class="tag">In-app</span>
+    <div class="leadership-list">
+        <div class="tile"><strong>Requirements to Design</strong>Break down business requirements into workflows, technical tasks, and clear implementation boundaries.</div>
+        <div class="tile"><strong>Code Quality</strong>Review implementation choices, encourage maintainable design, and help establish consistent coding practices.</div>
+        <div class="tile"><strong>Mentoring &amp; Collaboration</strong>Guide developers, discuss technical challenges, and share practical backend engineering experience.</div>
+        <div class="tile"><strong>Delivery Support</strong>Coordinate work, troubleshoot issues, support testing and deployment, and help keep delivery moving.</div>
     </div>
-
 </section>
 
 <!-- APPROACH -->
-
 <section id="approach" class="panel">
-
     <div class="section-label">Engineering Approach</div>
     <h2>How I Approach Backend Systems</h2>
 
-    <h3>1. Understand the Business Process</h3>
-    <p>
-        Clarify business needs, roles, process stages,
-        validation rules and integration boundaries before
-        shaping the implementation.
-    </p>
+    <h3>1. Understand Business Requirements</h3>
+    <p>Clarify business processes, roles, workflow stages, validation rules, and integration boundaries.</p>
 
-    <h3>2. Separate Responsibilities</h3>
-    <p>
-        Keep domain rules, application orchestration,
-        infrastructure and API concerns appropriately separated.
-    </p>
+    <h3>2. Design Maintainable Applications</h3>
+    <p>Separate responsibilities across application layers and apply object-oriented design principles and established patterns.</p>
 
-    <h3>3. Make Integrations Explicit</h3>
-    <p>
-        Treat external APIs, identity providers, payment gateways
-        and messaging providers as integration boundaries with
-        defined responsibilities.
-    </p>
+    <h3>3. Build Reliable Integrations</h3>
+    <p>Design and implement integrations with external APIs, identity providers, payment gateways, and messaging services.</p>
 
-    <h3>4. Support Maintainable Delivery</h3>
-    <p>
-        Use validation, logging, code review, testing and
-        deployment practices to support maintainability
-        and operational readiness.
-    </p>
+    <h3>4. Deliver and Improve</h3>
+    <p>Validate the solution, support testing and deployment, troubleshoot issues, and improve reliability through feedback and monitoring.</p>
 
     <div class="rule"></div>
-
     <h3>Technologies Represented in These Case Studies</h3>
-
     <div class="grid">
-        <div class="tile">
-            <strong>Platforms</strong>
-            C# · .NET Core / .NET · Java · Spring Boot
-        </div>
-        <div class="tile">
-            <strong>Architecture</strong>
-            Clean Architecture · REST APIs · Workflow-based systems · Design Patterns
-        </div>
-        <div class="tile">
-            <strong>Data</strong>
-            SQL Server · Oracle
-        </div>
-        <div class="tile">
-            <strong>Integration</strong>
-            External APIs · JWT SSO · Payment Gateway · Messaging Channels
-        </div>
-        <div class="tile">
-            <strong>Libraries & Infrastructure</strong>
-            MediatR · FluentValidation · Serilog · Quartz · Outbox Pattern
-        </div>
+        <div class="tile"><strong>Platforms</strong>C# · .NET Core / .NET · Java · Spring Boot</div>
+        <div class="tile"><strong>Architecture</strong>Clean Architecture · REST APIs · Workflow-based systems · Design Patterns</div>
+        <div class="tile"><strong>Data</strong>SQL Server · Oracle</div>
+        <div class="tile"><strong>Integration</strong>External APIs · GSB · JWT SSO · Payment Gateway · Messaging Channels</div>
+        <div class="tile"><strong>Libraries &amp; Infrastructure</strong>MediatR · FluentValidation · Serilog · Quartz · Outbox Pattern</div>
     </div>
+</section>
 
+<!-- RECOGNITION -->
+<section id="recognition" class="panel">
+    <div class="section-label">Professional Recognition</div>
+    <h2>Recognition &amp; Appreciation</h2>
+    <p>
+        Professional recognition received from InfoStrategic for contributions to the development
+        and delivery of government digital solutions.
+    </p>
+
+    <div class="recognition-grid">
+        <article class="recognition-card">
+            <a href="certificates/lilac-meet.pdf" target="_blank" rel="noopener">
+                <div class="certificate-preview"><span>View Certificate ↗</span></div>
+            </a>
+            <div class="recognition-info">
+                <h3>Lilac Meet – Video Conference</h3>
+                <p>Backend Developer</p>
+                <div class="recognition-meta">
+                    <span>Issued by InfoStrategic</span>
+                    <span>October 10, 2022</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="recognition-card">
+            <a href="certificates/electronic-notary.pdf" target="_blank" rel="noopener">
+                <div class="certificate-preview"><span>View Certificate ↗</span></div>
+            </a>
+            <div class="recognition-info">
+                <h3>Ministry of Justice – Electronic Notary</h3>
+                <p>Fullstack Developer</p>
+                <div class="recognition-meta">
+                    <span>Issued by InfoStrategic</span>
+                    <span>October 19, 2022</span>
+                </div>
+            </div>
+        </article>
+    </div>
 </section>
 
 <!-- CONTACT -->
-
 <section id="contact" class="panel">
-
     <div class="section-label">Contact</div>
     <h2>Let's Connect</h2>
-
     <p>
         <strong>Ehab Shaker</strong><br>
-        Senior .NET Developer | Backend Engineer | Technical Team Lead
+        Senior .NET Backend Engineer | Technical Team Lead
     </p>
-
     <p>
         LinkedIn:
-        <a href="https://www.linkedin.com/in/ehab-shaker/"
-           target="_blank" rel="noopener">
+        <a href="https://www.linkedin.com/in/ehab-shaker/" target="_blank" rel="noopener">
             linkedin.com/in/ehab-shaker
         </a>
     </p>
-
     <p>
         Email:
-        <a href="mailto:ehab-shaker319@outlook.com">
-            ehab-shaker319@outlook.com
-        </a>
+        <a href="mailto:ehab-shaker319@outlook.com">ehab-shaker319@outlook.com</a>
     </p>
-
     <p>Location: Tartous, Syria</p>
 
     <div class="rule"></div>
-
     <div class="section-label">Confidentiality</div>
-
     <p>
-        Project descriptions are intentionally kept at a high level.
-        No confidential implementation details, source code or
-        non-public system information are included.
+Project information is presented at a professional level while respecting client confidentiality and organizational policies. No source code, credentials, or confidential internal system details are disclosed.
     </p>
-
 </section>
-
-<section id="recognition" class="section">
-  <div class="section-header">
-    <span class="section-label">Professional Recognition</span>
-    <h2>Recognition & Appreciation</h2>
-    <p>
-      Recognition received from InfoStrategic for contributions
-      to the development and launch of delivered projects.
-    </p>
-  </div>
-
-  <div class="recognition-grid">
-
-    <article class="recognition-card">
-      <a href="certificates/lilac-meet.pdf"
-         target="_blank"
-         rel="noopener">
-        <div class="certificate-preview">
-          <span>View Certificate ↗</span>
-        </div>
-      </a>
-
-      <div class="recognition-info">
-        <h3>Lilac Meet – Video Conference</h3>
-        <p>Backend Developer</p>
-        <div class="recognition-meta">
-          <span>Issued by InfoStrategic</span>
-          <span>October 10, 2022</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="recognition-card">
-      <a href="certificates/electronic-notary.pdf"
-         target="_blank"
-         rel="noopener">
-        <div class="certificate-preview">
-          <span>View Certificate ↗</span>
-        </div>
-      </a>
-
-      <div class="recognition-info">
-        <h3>Ministry of Justice – Electronic Notary</h3>
-        <p>Fullstack Developer</p>
-        <div class="recognition-meta">
-          <span>Issued by InfoStrategic</span>
-          <span>October 19, 2022</span>
-        </div>
-      </div>
-    </article>
-
-  </div>
-</section>
-
 
 </main>
 
@@ -896,6 +643,5 @@ footer .container {
     <a href="#top" style="color:white">Back to top ↑</a>
 </div>
 </footer>
-
 </body>
 </html>
