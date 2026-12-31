@@ -235,6 +235,15 @@ footer .container {
     header .role, header .intro { color: var(--ink); }
     .panel { box-shadow: none; }
 }
+
+.button-icon { display: inline-flex; width: 16px; height: 16px; margin-right: 7px; vertical-align: -3px; }
+.button-icon svg { width: 100%; height: 100%; fill: currentColor; }
+.project-index { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.project-index h3 { margin: 0 0 10px; }
+.project-index ol { margin: 0; padding-left: 25px; }
+.project-index li { margin: 7px 0; padding-left: 4px; }
+.project-index a { font-weight: 600; }
+
 </style>
 </head>
 
@@ -256,8 +265,9 @@ footer .container {
         <div class="metric">Enterprise &amp; Government Systems</div>
     </div>
     <div class="hero-actions">
-        <a class="button primary" href="#contact">Let's Connect</a>
-        <a class="button secondary" href="https://www.linkedin.com/in/ehab-shaker/" target="_blank" rel="noopener">View LinkedIn ↗</a>
+        <a class="button primary" href="#contact"><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></span>Let's Connect</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/ehab-shaker/" target="_blank" rel="noopener"><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.58c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.68H9.34V8.99h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.38 4.27 5.48v6.27ZM5.32 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM3.54 20.45H7.1V8.99H3.54v11.46ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0Z"/></svg></span>View LinkedIn</a>
+        <a class="button secondary" href="cv.pdf" download><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v10.17l3.59-3.58L17 11l-5 5-5-5 1.41-1.41L11 13.17V3h1ZM4 19h16v2H4v-2Z"/></svg></span>Download CV</a>
     </div>
 </div>
 </header>
@@ -266,15 +276,11 @@ footer .container {
 <div class="container">
     <a href="#overview">Profile</a>
     <a href="#snapshot">Snapshot</a>
-    <a href="#industrial">Industrial Platform</a>
-    <a href="#cooperation">Confidential Project</a>
-    <a href="#enotary">E-Notary</a>
-    <a href="#notification">Notification System</a>
-    <a href="#video">Video Conference</a>
-	<a href="#leadership">Leadership</a>
+    <a href="#project-index">Selected Projects</a>
+    <a href="#leadership">Leadership</a>
     <a href="#approach">Approach</a>
     <a href="#recognition">Recognition</a>
-    <!--<a href="#contact">Contact</a>-->
+    <a href="#contact">Contact</a>
 </div>
 </nav>
 
@@ -305,6 +311,16 @@ footer .container {
             <strong>Technical Leadership &amp; Delivery</strong>
             Requirements analysis, task planning, code reviews, mentoring, testing, and deployment.
         </div>
+    </div>
+    <div id="project-index" class="project-index">
+        <h3>Selected Projects</h3>
+        <ol>
+            <li><a href="#industrial">Industrial Opportunities Management System</a></li>
+            <li><a href="#cooperation">Confidential Project (Name Undisclosed)</a></li>
+            <li><a href="#enotary">E-Notary System</a></li>
+            <li><a href="#notification">Notification System</a></li>
+            <li><a href="#video">Video Conference Solution</a></li>
+        </ol>
     </div>
 </section>
 
