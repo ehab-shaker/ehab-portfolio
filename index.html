@@ -362,6 +362,87 @@ footer{padding:32px 0}
  .meta-icon,.callout-ic,.h3-ic,.contact-ic,.label-ic{background:#243a55; color:#3ec6c8}
 }
 
+
+/* Hero visual card */
+.hero-grid{display:grid; grid-template-columns:minmax(0,1.55fr) 268px; gap:36px; align-items:center}
+.hero-bottom{grid-column:1/-1}
+.hero-visual{background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.16); border-radius:14px; padding:13px 15px 14px; backdrop-filter:blur(6px); box-shadow:0 14px 30px rgba(0,0,0,.20)}
+.hv-head{display:flex; gap:6px; margin-bottom:12px}
+.hv-head span{width:7px; height:7px; border-radius:50%; background:rgba(255,255,255,.28)}
+.hv-head span:first-child{background:#3ec6c8}
+.hv-layers{position:relative; display:flex; flex-direction:column; gap:7px}
+.hv-layers::before{content:""; position:absolute; left:23px; top:10px; bottom:10px; width:1px; background:linear-gradient(rgba(62,198,200,.55),rgba(62,198,200,.12))}
+.layer{position:relative; display:flex; align-items:center; gap:10px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.11); border-radius:9px; padding:7px 10px}
+.layer-ic{display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; width:30px; height:30px; border-radius:8px; background:rgba(21,154,156,.22); color:#3ec6c8; border:1px solid rgba(62,198,200,.35)}
+.layer-ic svg{width:16px; height:16px}
+.layer-name{color:#eef4fa; font-weight:700; font-size:13.5px; letter-spacing:.01em}
+.hv-shield{display:flex; justify-content:flex-end; margin-top:10px}
+.hv-shield-ic{display:inline-flex; align-items:center; justify-content:center; width:27px; height:27px; border-radius:50%; background:rgba(21,154,156,.25); color:#3ec6c8; border:1px solid rgba(62,198,200,.4)}
+.hv-shield-ic svg{width:14px; height:14px}
+@keyframes hvIn{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
+.layer{animation:hvIn .5s ease both}
+.layer:nth-child(2){animation-delay:.08s}.layer:nth-child(3){animation-delay:.16s}.layer:nth-child(4){animation-delay:.24s}.layer:nth-child(5){animation-delay:.32s}
+@media (prefers-reduced-motion: reduce){ .layer{animation:none} }
+@media(max-width:900px){
+ .hero-grid{grid-template-columns:1fr; gap:30px}
+ .hero-visual{max-width:320px; width:100%}
+ .hero-bottom{grid-column:auto}
+}
+
+
+/* FINAL: restore original hero flow + small corner visual */
+header{position:relative}
+.hero-visual{
+ position:absolute;
+ top:44px;
+ right:max(22px, calc((100vw - 1120px)/2 + 20px));
+ width:202px;
+ padding:11px 12px 11px;
+ border-radius:12px;
+ box-shadow:0 12px 26px rgba(0,0,0,.20);
+}
+.hv-head{margin-bottom:9px}
+.hv-head span{width:6px; height:6px}
+.hv-layers{gap:6px}
+.hv-layers::before{left:20px; top:8px; bottom:8px}
+.layer{gap:8px; padding:5px 9px; border-radius:8px}
+.layer-ic{width:25px; height:25px; border-radius:7px}
+.layer-ic svg{width:13px; height:13px}
+.layer-name{font-size:12.5px}
+.hv-shield{margin-top:8px}
+.hv-shield-ic{width:23px; height:23px}
+.hv-shield-ic svg{width:12px; height:12px}
+@media(max-width:1100px){ .hero-visual{display:none} }
+
+
+/* Hero art: small code window (replaces layers card) */
+.hero-art{
+ position:absolute; top:40px;
+ right:max(22px, calc((100vw - 1120px)/2 + 20px));
+ width:228px;
+ background:rgba(13,26,42,.55);
+ border:1px solid rgba(255,255,255,.16);
+ border-radius:12px;
+ padding:12px 14px 14px;
+ box-shadow:0 14px 30px rgba(0,0,0,.28);
+ backdrop-filter:blur(6px);
+}
+.cw-head{display:flex; gap:6px; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,.10); margin-bottom:12px}
+.cw-head span{width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,.25)}
+.cw-head span:first-child{background:#3ec6c8}
+.cw-body{display:flex; flex-direction:column; gap:9px}
+.cw-line{display:flex; gap:7px; align-items:center}
+.cw-bar{display:block; height:7px; border-radius:4px; background:rgba(255,255,255,.28)}
+.cw-line .cw-bar:nth-child(1){background:rgba(62,198,200,.75)}
+.cw-line .cw-bar:nth-child(2){background:rgba(255,255,255,.35)}
+.cw-line .cw-bar:nth-child(3){background:rgba(122,168,214,.65)}
+.cw-status{display:flex; justify-content:flex-end; margin-top:12px}
+.cw-dot{width:8px; height:8px; border-radius:50%; background:#3ec6c8; box-shadow:0 0 0 4px rgba(62,198,200,.18)}
+@keyframes cwIn{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+.hero-art{animation:cwIn .5s ease both}
+@media (prefers-reduced-motion: reduce){ .hero-art{animation:none} }
+@media(max-width:1100px){ .hero-art{display:none} }
+
 </style>
 </head>
 
@@ -377,6 +458,18 @@ footer{padding:32px 0}
         and reliable background services. I combine hands-on engineering with technical
         leadership, code review, mentoring, and solution design.
     </p>
+    <div class="hero-art" aria-hidden="true">
+  <div class="cw-head"><span></span><span></span><span></span></div>
+  <div class="cw-body">
+<div class="cw-line" style=""><span class="cw-bar" style="width:38px"></span><span class="cw-bar" style="width:62px"></span><span class="cw-bar" style="width:24px"></span></div>
+<div class="cw-line" style="margin-left:18px"><span class="cw-bar" style="width:18px"></span><span class="cw-bar" style="width:44px"></span><span class="cw-bar" style="width:70px"></span><span class="cw-bar" style="width:20px"></span></div>
+<div class="cw-line" style=""><span class="cw-bar" style="width:55px"></span><span class="cw-bar" style="width:30px"></span></div>
+<div class="cw-line" style="margin-left:18px"><span class="cw-bar" style="width:14px"></span><span class="cw-bar" style="width:48px"></span><span class="cw-bar" style="width:36px"></span></div>
+<div class="cw-line" style=""><span class="cw-bar" style="width:42px"></span><span class="cw-bar" style="width:18px"></span><span class="cw-bar" style="width:58px"></span></div>
+<div class="cw-line" style=""><span class="cw-bar" style="width:26px"></span><span class="cw-bar" style="width:40px"></span></div>
+  </div>
+  <div class="cw-status"><span class="cw-dot"></span></div>
+</div>
     <div class="metrics">
         <div class="metric"><span class="metric-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>15+ Years of Experience</div>
         <div class="metric"><span class="metric-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Backend &amp; System Design</div>
