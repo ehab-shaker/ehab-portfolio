@@ -8,6 +8,7 @@
 <meta property="og:title" content="Ehab Shaker | Senior .NET Backend Engineer & Technical Team Lead">
 <meta property="og:description" content="Portfolio of Ehab Shaker, Senior .NET Backend Engineer and Technical Team Lead.">
 <meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="shortcut icon" href="favicon.ico">
 <title>Ehab Shaker | Senior .NET Backend Engineer &amp; Technical Team Lead</title>
@@ -244,10 +245,128 @@ footer .container {
 .project-index li { margin: 7px 0; padding-left: 4px; }
 .project-index a { font-weight: 600; }
 
+
+/* ===== STYLE PREVIEW IMPROVEMENTS ===== */
+:root{
+ --navy:#14283f; --blue:#2c4a6b; --teal:#159a9c; --teal-dark:#0f766e;
+ --ink:#243447; --muted:#65758b; --pale:#eef3f8; --line:#d8e0e8;
+ --radius:14px; --shadow-sm:0 2px 10px rgba(20,40,63,.05);
+ --shadow-lg:0 16px 40px rgba(20,40,63,.13);
+}
+body{background:#eef2f6; font-family:"Inter","Segoe UI",Arial,sans-serif; line-height:1.7; font-size:17px}
+.container{width:min(1120px,calc(100% - 40px))}
+h1{font-family:"Inter",sans-serif; letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,38px); letter-spacing:-.015em; margin-bottom:18px}
+h3{font-size:19px; color:var(--navy); margin-top:30px}
+p, li{max-width:72ch}
+header{
+ background:
+  linear-gradient(rgba(21,154,156,.07) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(21,154,156,.07) 1px, transparent 1px),
+  linear-gradient(135deg,#0f2236 0%,#1b3a5c 60%,#17334f 100%);
+ background-size:44px 44px,44px 44px,100% 100%;
+ padding:88px 0 72px;
+}
+.eyebrow,.section-label{color:var(--teal-dark); letter-spacing:1.8px; font-size:12.5px}
+header .eyebrow{color:#3ec6c8}
+.role{font-size:20px; color:#d7e2ee}
+.intro{font-size:18px; line-height:1.75}
+.metrics{gap:0; margin-top:36px; border-top:1px solid rgba(255,255,255,.18); padding-top:24px; max-width:none; flex-wrap:nowrap}
+.metric{border:none; padding:0 18px 0 0; margin-right:18px; border-right:1px solid rgba(255,255,255,.18); border-radius:0; font-weight:700; color:#fff; white-space:nowrap; font-size:15.5px; flex:0 0 auto}
+.metric:last-child{border-right:none}
+.button{padding:13px 22px; border-radius:10px; font-size:15px; transition:transform .18s ease, box-shadow .18s ease, background .18s ease}
+.button:hover{transform:translateY(-2px); text-decoration:none}
+.button.primary{background:var(--teal); box-shadow:0 8px 20px rgba(21,154,156,.35)}
+.button.primary:hover{background:#117e80}
+.button.secondary{border-color:rgba(255,255,255,.45); background:rgba(255,255,255,.06); backdrop-filter:blur(4px)}
+nav{box-shadow:0 1px 0 var(--line); transition:box-shadow .2s}
+nav.scrolled{box-shadow:0 8px 24px rgba(20,40,63,.12)}
+nav a{position:relative; padding:4px 2px}
+nav a.active{color:var(--teal-dark)}
+nav a.active::after{content:""; position:absolute; left:0; right:0; bottom:-2px; height:3px; border-radius:3px; background:var(--teal)}
+main{padding:56px 0 80px}
+section{margin-bottom:48px; scroll-margin-top:86px}
+.panel{border-radius:var(--radius); padding:40px 44px; box-shadow:var(--shadow-sm); border-color:#dbe4ee}
+.tile{border-radius:12px; padding:22px; transition:transform .18s ease, box-shadow .18s ease; box-shadow:var(--shadow-sm)}
+.tile:hover{transform:translateY(-3px); box-shadow:var(--shadow-lg)}
+.grid{gap:18px}
+.meta{border-radius:10px; padding:14px 16px; border:1px solid #e1e9f1}
+.meta strong{color:var(--teal-dark); letter-spacing:.06em}
+.tag{font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12.5px; border-radius:8px; padding:7px 12px; background:#fff; border-color:#c9d8e6}
+.callout{border-radius:0 10px 10px 0; padding:18px 20px; font-size:15.5px}
+ul li::marker{color:var(--teal); font-weight:700}
+.certificate-preview{min-height:170px; background:linear-gradient(160deg,#f4f8fb,#e4edf4); font-family:"JetBrains Mono",monospace; font-size:13px; letter-spacing:.04em}
+.recognition-card{transition:transform .18s ease, box-shadow .18s ease}
+.recognition-card:hover{transform:translateY(-3px); box-shadow:var(--shadow-lg)}
+footer{padding:32px 0}
+#progress{position:fixed; top:0; left:0; height:3px; background:var(--teal); width:0; z-index:50}
+.reveal{opacity:0; transform:translateY(14px); transition:opacity .55s ease, transform .55s ease}
+.reveal.visible{opacity:1; transform:none}
+@media (prefers-reduced-motion: reduce){ .reveal{opacity:1; transform:none; transition:none} .button,.tile{transition:none} }
+@media(max-width:700px){ .panel{padding:26px 22px} main{padding:36px 0 56px} section{margin-bottom:32px} .metric{border-right:none; padding-right:0; margin-right:16px} }
+@media(max-width:1024px){ .metrics{flex-wrap:wrap; row-gap:12px} .metric{font-size:15px} }
+@media(max-width:640px){ .metrics{flex-wrap:wrap} .metric{white-space:normal; border-right:none; padding-right:0; margin-right:18px} }
+@media (prefers-color-scheme: dark){
+ body{background:#0d1826; color:#dbe5f0}
+ .panel,.tile,.recognition-card{background:#16263a; border-color:#2a415c; color:#dbe5f0}
+ h2,h3,.tile strong,.meta strong{color:#eef4fa}
+ .meta{background:#1c3049; border-color:#2a415c}
+ .tag{background:#1c3049; color:#cfe0ef; border-color:#2a415c}
+ .callout{background:#1c3049; color:#e6eef6}
+ nav{background:#16263a; border-color:#2a415c}
+ nav a{color:#dbe5f0}
+}
+
+
+.tile-icon{display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:11px; background:var(--pale); color:var(--teal-dark); margin-bottom:12px}
+.tile-icon svg{width:21px; height:21px}
+@media (prefers-color-scheme: dark){ .tile-icon{background:#1c3049; color:#3ec6c8} }
+
+
+/* Compact certificate cards */
+.recognition-grid{gap:18px; margin-top:22px}
+.recognition-card{display:flex; flex-direction:column; border-radius:14px; padding:22px; box-shadow:var(--shadow-sm); transition:transform .18s ease, box-shadow .18s ease}
+.recognition-card:hover{transform:translateY(-3px); box-shadow:var(--shadow-lg)}
+.cert-main{display:flex; gap:16px; align-items:flex-start}
+.cert-icon{display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; width:52px; height:52px; border-radius:14px; background:var(--pale); color:var(--teal-dark)}
+.cert-icon svg{width:28px; height:28px}
+.recognition-info{padding:0}
+.recognition-info h3{margin:2px 0 4px; font-size:17px}
+.recognition-info p{margin:0 0 8px; font-size:14.5px}
+.cert-link{display:inline-flex; align-items:center; gap:6px; margin-top:16px; padding-top:14px; border-top:1px solid var(--line); font-weight:700; font-size:14px; color:var(--teal-dark)}
+.cert-link:hover{text-decoration:none; color:var(--teal)}
+.cert-arrow{width:15px; height:15px}
+@media (prefers-color-scheme: dark){ .cert-icon{background:#1c3049; color:#3ec6c8} .cert-link{color:#3ec6c8} }
+
+
+/* Icons everywhere */
+.meta-icon{display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:9px; background:#fff; color:var(--teal-dark); margin-bottom:9px; box-shadow:inset 0 0 0 1px #dbe4ee}
+.meta-icon svg{width:18px; height:18px}
+.meta strong{margin-bottom:2px}
+.h3-icon{display:flex; align-items:center; gap:10px}
+.h3-ic{display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; width:30px; height:30px; border-radius:8px; background:var(--pale); color:var(--teal-dark)}
+.h3-ic svg{width:16px; height:16px}
+.callout{display:flex; gap:12px; align-items:flex-start}
+.callout-ic{display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; width:32px; height:32px; border-radius:9px; background:#fff; color:var(--teal-dark)}
+.callout-ic svg{width:17px; height:17px}
+.contact-row{display:flex; align-items:center; gap:12px}
+.contact-ic{display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; width:36px; height:36px; border-radius:10px; background:var(--pale); color:var(--teal-dark)}
+.contact-ic svg{width:18px; height:18px}
+.label-icon{display:flex; align-items:center; gap:8px}
+.label-ic{display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; border-radius:7px; background:var(--pale); color:var(--teal-dark)}
+.label-ic svg{width:14px; height:14px}
+.metric{display:inline-flex; align-items:center; gap:9px}
+.metric-ic{display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; border-radius:8px; background:rgba(255,255,255,.09); color:#3ec6c8; flex:0 0 auto}
+.metric-ic svg{width:15px; height:15px}
+@media (prefers-color-scheme: dark){
+ .meta-icon,.callout-ic,.h3-ic,.contact-ic,.label-ic{background:#243a55; color:#3ec6c8}
+}
+
 </style>
 </head>
 
 <body>
+<div id="progress" aria-hidden="true"></div>
 <header id="top">
 <div class="container">
     <h1>Ehab Shaker</h1>
@@ -259,10 +378,10 @@ footer .container {
         leadership, code review, mentoring, and solution design.
     </p>
     <div class="metrics">
-        <div class="metric">15+ Years of Experience</div>
-        <div class="metric">Backend &amp; System Design</div>
-        <div class="metric">Technical Leadership</div>
-        <div class="metric">Enterprise &amp; Government Systems</div>
+        <div class="metric"><span class="metric-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>15+ Years of Experience</div>
+        <div class="metric"><span class="metric-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Backend &amp; System Design</div>
+        <div class="metric"><span class="metric-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Technical Leadership</div>
+        <div class="metric"><span class="metric-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span>Enterprise &amp; Government Systems</div>
     </div>
     <div class="hero-actions">
         <a class="button primary" href="#contact"><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></span>Let's Connect</a>
@@ -296,24 +415,24 @@ footer .container {
     </p>
     <div class="grid">
         <div class="tile">
-            <strong>Backend Development</strong>
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><strong>Backend Development</strong>
             .NET / ASP.NET Core Web API, C#, Java, REST APIs, and service integrations.
         </div>
         <div class="tile">
-            <strong>Application Design</strong>
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span><strong>Application Design</strong>
             Clean Architecture, workflow-driven systems, object-oriented design, and design patterns.
         </div>
         <div class="tile">
-            <strong>Data &amp; Integration</strong>
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span><strong>Data &amp; Integration</strong>
             SQL Server, Oracle, external APIs, government system integration, payment gateways, and messaging.
         </div>
         <div class="tile">
-            <strong>Technical Leadership &amp; Delivery</strong>
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><strong>Technical Leadership &amp; Delivery</strong>
             Requirements analysis, task planning, code reviews, mentoring, testing, and deployment.
         </div>
     </div>
     <div id="project-index" class="project-index">
-        <h3>Selected Projects</h3>
+        <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></span>Selected Projects</h3>
         <ol>
             <li><a href="#industrial">Industrial Opportunities Management System</a></li>
             <li><a href="#cooperation">Confidential Project (Name Undisclosed)</a></li>
@@ -334,10 +453,10 @@ footer .container {
         and reliable software that can integrate with surrounding systems.
     </p>
     <div class="grid snapshot">
-        <div class="tile"><strong>Hands-on Engineering</strong>Design and implementation of APIs, workflows, persistence, background services, and integrations.</div>
-        <div class="tile"><strong>Technical Ownership</strong>Requirements analysis, solution design, implementation decisions, code reviews, and troubleshooting.</div>
-        <div class="tile"><strong>Reliable Integrations</strong>Bidirectional communication, authentication, retries, message tracking, and external system boundaries.</div>
-        <div class="tile"><strong>Team Enablement</strong>Task coordination, mentoring, technical guidance, and support for consistent delivery.</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><strong>Hands-on Engineering</strong>Design and implementation of APIs, workflows, persistence, background services, and integrations.</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><strong>Technical Ownership</strong>Requirements analysis, solution design, implementation decisions, code reviews, and troubleshooting.</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><strong>Reliable Integrations</strong>Bidirectional communication, authentication, retries, message tracking, and external system boundaries.</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><strong>Team Enablement</strong>Task coordination, mentoring, technical guidance, and support for consistent delivery.</div>
     </div>
 </section>
 
@@ -346,18 +465,18 @@ footer .container {
     <h2>Industrial Opportunities Management System</h2>
     <p><strong>UAE Ministry of Industry</strong></p>
     <div class="project-meta">
-        <div class="meta"><strong>Role</strong><span>Backend Solution Design &amp; Implementation</span></div>
-        <div class="meta"><strong>Platform</strong><span>.NET 10 / ASP.NET Core Web API</span></div>
-        <div class="meta"><strong>Database</strong><span>SQL Server</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></span><strong>Role</strong><span>Backend Solution Design &amp; Implementation</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></span><strong>Platform</strong><span>.NET 10 / ASP.NET Core Web API</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span><strong>Database</strong><span>SQL Server</span></div>
     </div>
 
-    <h3>Business Context</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>Business Context</h3>
     <p>
         A platform for managing industrial opportunities and their participation lifecycle,
         including opportunity creation, review, publication, evaluation, and outcome management.
     </p>
 
-    <h3>Design &amp; Implementation</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></span>Design &amp; Implementation</h3>
     <ul>
         <li>Independently designed and developed the complete backend solution, from initial project setup in Visual Studio through full code implementation.</li>
         <li>Analyzed the business requirements document and translated its conceptual specifications into technical design, application workflows, and implementation logic.</li>
@@ -368,7 +487,7 @@ footer .container {
         <li>Used Serilog for logging, Quartz for scheduling, and Scrutor for dependency registration.</li>
     </ul>
 
-    <h3>Opportunity Lifecycle</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></span>Opportunity Lifecycle</h3>
     <div class="tags">
         <span class="tag">Create</span><span class="tag">Draft</span><span class="tag">Review</span>
         <span class="tag">Published</span><span class="tag">Evaluation</span>
@@ -379,10 +498,10 @@ footer .container {
         actions and valid transitions, from initial creation and review to publication,
         evaluation, and final outcomes.
     </p>
-    <div class="callout">
+    <div class="callout"><span class="callout-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><span>
         Technology: .NET 10 · ASP.NET Core Web API · SQL Server · Clean Architecture ·
         MediatR · FluentValidation · JWT SSO · Serilog · Quartz · Scrutor
-    </div>
+    </span></div>
 </section>
 
 <section id="cooperation" class="panel">
@@ -390,33 +509,33 @@ footer .container {
     <h2>Confidential Project (Name Undisclosed)</h2>
     <p><strong>UAE Ministry of Justice</strong></p>
     <div class="project-meta">
-        <div class="meta"><strong>Role</strong><span>System Design &amp; Core Backend Development</span></div>
-        <div class="meta"><strong>Platform</strong><span>.NET Core 3.1 · ASP.NET Core Web API</span></div>
-        <div class="meta"><strong>Database</strong><span>SQL Server</span></div>
-        <div class="meta"><strong>Integration</strong><span>REST APIs · JSON · Government Service Bus (GSB)</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></span><strong>Role</strong><span>System Design &amp; Core Backend Development</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></span><strong>Platform</strong><span>.NET Core 3.1 · ASP.NET Core Web API</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span><strong>Database</strong><span>SQL Server</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><strong>Integration</strong><span>REST APIs · JSON · Government Service Bus (GSB)</span></div>
     </div>
 
-    <h3>System Context</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>System Context</h3>
 <p>
     A confidential government project involving technical integration
     between the UAE Ministry of Justice and other government entities.
 </p>
 
-    <h3>System Design &amp; Core Development</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>System Design &amp; Core Development</h3>
     <ul>
         <li>Designed and developed the core system from scratch, taking end-to-end responsibility for its backend design and implementation.</li>
         <li>Translated the system requirements into application workflows, core business logic, and backend functionality.</li>
         <li>Collaborated with other developers on supporting components, including parts of the administration dashboard.</li>
     </ul>
 
-    <h3>Government System Integration</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span>Government System Integration</h3>
 <ul>
 <li>Designed and implemented bidirectional REST API integrations using JSON for data exchange between government entities, covering both direct integration and GSB-mediated integration.</li>
 <li>Defined integration workflows, data structures, and bidirectional communication handling.</li>
 <li>Implemented separate authentication mechanisms for the GSB platform and external entities.</li>
 </ul>
 
-    <h3>Event-Driven Integration Processing</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>Event-Driven Integration Processing</h3>
     <ul>
         <li>Used MediatR Notifications to capture business events requiring external communication and register the information needed for subsequent processing.</li>
         <li>Applied the Transactional Outbox Pattern to persist integration messages for background processing.</li>
@@ -424,10 +543,10 @@ footer .container {
         <li>Implemented automatic retries and message status tracking to manage delivery failures and monitor processing progress.</li>
     </ul>
 
-    <div class="callout">
+    <div class="callout"><span class="callout-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>
         Engineering focus: bidirectional government integration, GSB connectivity,
         layered authentication, event-driven processing, and reliable message delivery.
-    </div>
+    </span></div>
     <div class="tags">
         <span class="tag">.NET Core 3.1</span><span class="tag">REST APIs</span>
         <span class="tag">JSON</span><span class="tag">GSB</span>
@@ -441,17 +560,17 @@ footer .container {
     <h2>E-Notary System</h2>
     <p><strong>UAE Ministry of Justice</strong></p>
     <div class="project-meta">
-        <div class="meta"><strong>Role</strong><span>Backend Developer</span></div>
-        <div class="meta"><strong>Technology</strong><span>.NET Core 3.1 · SQL Server</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></span><strong>Role</strong><span>Backend Developer</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><strong>Technology</strong><span>.NET Core 3.1 · SQL Server</span></div>
     </div>
 
-    <h3>System Context</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>System Context</h3>
     <p>
         An electronic notarization platform built around configurable workflows.
         Different notarial services can require different stages and approval paths.
     </p>
 
-    <h3>Backend Contributions</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Backend Contributions</h3>
     <ul>
         <li>Developed backend functionality using .NET Core 3.1 and SQL Server.</li>
         <li>Implemented configurable workflow stages and service-specific process requirements.</li>
@@ -459,10 +578,10 @@ footer .container {
         <li>Worked on PDF generation and integration with an external payment gateway.</li>
         <li>Contributed to deployment, database monitoring, and optimization.</li>
     </ul>
-    <div class="callout">
+    <div class="callout"><span class="callout-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>
         Engineering focus: configurable business workflows that accommodate
         different service requirements and approval paths.
-    </div>
+    </span></div>
 </section>
 
 <section id="notification" class="panel">
@@ -470,19 +589,19 @@ footer .container {
     <h2>Notification System</h2>
     <p><strong>Multi-channel Messaging Service</strong></p>
     <div class="project-meta">
-        <div class="meta"><strong>Role</strong><span>Backend Developer &amp; System Designer</span></div>
-        <div class="meta"><strong>Platform</strong><span>Spring Boot</span></div>
-        <div class="meta"><strong>Database</strong><span>SQL Server</span></div>
-        <div class="meta"><strong>Design</strong><span>Outbox · Observer · strategy · Factory</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></span><strong>Role</strong><span>Backend Developer &amp; System Designer</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></span><strong>Platform</strong><span>Spring Boot</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span><strong>Database</strong><span>SQL Server</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span><strong>Design</strong><span>Outbox · Observer · strategy · Factory</span></div>
     </div>
 
-    <h3>System Context</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>System Context</h3>
     <p>
         A notification service designed to deliver messages through multiple channels
         using provider-specific integrations.
     </p>
 
-    <h3>Implementation Highlights</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>Implementation Highlights</h3>
     <ul>
         <li>Applied the Outbox Pattern to support message processing.</li>
         <li>Used Observer, Proxy, and Factory patterns in the notification design.</li>
@@ -500,27 +619,27 @@ footer .container {
     <h2>Video Conference Solution</h2>
     <p><strong>UAE Ministry of Justice</strong></p>
     <div class="project-meta">
-        <div class="meta"><strong>Role</strong><span>Backend Developer</span></div>
-        <div class="meta"><strong>Technology</strong><span>.NET Core 6 · Oracle</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></span><strong>Role</strong><span>Backend Developer</span></div>
+        <div class="meta"><span class="meta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><strong>Technology</strong><span>.NET Core 6 · Oracle</span></div>
     </div>
 
-    <h3>System Context</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>System Context</h3>
     <p>
         A meeting and event coordination solution supporting video-conference activities
         and integration with the UAE Public Prosecution.
     </p>
 
-    <h3>Backend Contributions</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Backend Contributions</h3>
     <ul>
         <li>Developed backend functionality for managing events and meetings.</li>
         <li>Implemented meeting invitations and calendar integration.</li>
         <li>Implemented availability lookup based on defined criteria.</li>
         <li>Integrated the solution with multiple government systems.</li>
     </ul>
-    <div class="callout">
+    <div class="callout"><span class="callout-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>
         Engineering focus: meeting coordination workflows and direct integration
         with another government system.
-    </div>
+    </span></div>
 </section>
 
 <!-- PROJECT 1 -->
@@ -547,10 +666,10 @@ footer .container {
         with practical technical decisions and a consistent delivery process.
     </p>
     <div class="leadership-list">
-        <div class="tile"><strong>Requirements to Design</strong>Break down business requirements into workflows, technical tasks, and clear implementation boundaries.</div>
-        <div class="tile"><strong>Code Quality</strong>Review implementation choices, encourage maintainable design, and help establish consistent coding practices.</div>
-        <div class="tile"><strong>Mentoring &amp; Collaboration</strong>Guide developers, discuss technical challenges, and share practical backend engineering experience.</div>
-        <div class="tile"><strong>Delivery Support</strong>Coordinate work, troubleshoot issues, support testing and deployment, and help keep delivery moving.</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></span><strong>Requirements to Design</strong>Break down business requirements into workflows, technical tasks, and clear implementation boundaries.</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span><strong>Code Quality</strong>Review implementation choices, encourage maintainable design, and help establish consistent coding practices.</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><strong>Mentoring &amp; Collaboration</strong>Guide developers, discuss technical challenges, and share practical backend engineering experience.</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><strong>Delivery Support</strong>Coordinate work, troubleshoot issues, support testing and deployment, and help keep delivery moving.</div>
     </div>
 </section>
 
@@ -559,26 +678,26 @@ footer .container {
     <div class="section-label">Engineering Approach</div>
     <h2>How I Approach Backend Systems</h2>
 
-    <h3>1. Understand Business Requirements</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>1. Understand Business Requirements</h3>
     <p>Clarify business processes, roles, workflow stages, validation rules, and integration boundaries.</p>
 
-    <h3>2. Design Maintainable Applications</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>2. Design Maintainable Applications</h3>
     <p>Separate responsibilities across application layers and apply object-oriented design principles and established patterns.</p>
 
-    <h3>3. Build Reliable Integrations</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>3. Build Reliable Integrations</h3>
     <p>Design and implement integrations with external APIs, identity providers, payment gateways, and messaging services.</p>
 
-    <h3>4. Deliver and Improve</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></span>4. Deliver and Improve</h3>
     <p>Validate the solution, support testing and deployment, troubleshoot issues, and improve reliability through feedback and monitoring.</p>
 
     <div class="rule"></div>
-    <h3>Technologies Represented in These Case Studies</h3>
+    <h3 class="h3-icon"><span class="h3-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Technologies Represented in These Case Studies</h3>
     <div class="grid">
-        <div class="tile"><strong>Platforms</strong>C# · .NET Core / .NET · Java · Spring Boot</div>
-        <div class="tile"><strong>Architecture</strong>Clean Architecture · REST APIs · Workflow-based systems · Design Patterns</div>
-        <div class="tile"><strong>Data</strong>SQL Server · Oracle</div>
-        <div class="tile"><strong>Integration</strong>External APIs · GSB · JWT SSO · Payment Gateway · Messaging Channels</div>
-        <div class="tile"><strong>Libraries &amp; Infrastructure</strong>MediatR · FluentValidation · Serilog · Quartz · Outbox Pattern</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></span><strong>Platforms</strong>C# · .NET Core / .NET · Java · Spring Boot</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span><strong>Architecture</strong>Clean Architecture · REST APIs · Workflow-based systems · Design Patterns</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span><strong>Data</strong>SQL Server · Oracle</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><strong>Integration</strong>External APIs · GSB · JWT SSO · Payment Gateway · Messaging Channels</div>
+        <div class="tile"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span><strong>Libraries &amp; Infrastructure</strong>MediatR · FluentValidation · Serilog · Quartz · Outbox Pattern</div>
     </div>
 </section>
 
@@ -593,31 +712,33 @@ footer .container {
 
     <div class="recognition-grid">
         <article class="recognition-card">
-            <a href="certificates/lilac-meet.pdf" target="_blank" rel="noopener">
-                <div class="certificate-preview"><span>View Certificate ↗</span></div>
-            </a>
-            <div class="recognition-info">
-                <h3>Lilac Meet – Video Conference</h3>
-                <p>Backend Developer</p>
-                <div class="recognition-meta">
-                    <span>Issued by InfoStrategic</span>
-                    <span>October 10, 2022</span>
+            <div class="cert-main">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/><path d="M9.5 8l2 2 3.5-3.5"/></svg></span>
+                <div class="recognition-info">
+                    <h3>Lilac Meet – Video Conference</h3>
+                    <p>Backend Developer</p>
+                    <div class="recognition-meta">
+                        <span>Issued by InfoStrategic</span>
+                        <span>October 10, 2022</span>
+                    </div>
                 </div>
             </div>
+            <a class="cert-link" href="certificates/lilac-meet.pdf" target="_blank" rel="noopener">View Certificate <svg class="cert-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
         </article>
 
         <article class="recognition-card">
-            <a href="certificates/electronic-notary.pdf" target="_blank" rel="noopener">
-                <div class="certificate-preview"><span>View Certificate ↗</span></div>
-            </a>
-            <div class="recognition-info">
-                <h3>Ministry of Justice – Electronic Notary</h3>
-                <p>Fullstack Developer</p>
-                <div class="recognition-meta">
-                    <span>Issued by InfoStrategic</span>
-                    <span>October 19, 2022</span>
+            <div class="cert-main">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/><path d="M9.5 8l2 2 3.5-3.5"/></svg></span>
+                <div class="recognition-info">
+                    <h3>Ministry of Justice – Electronic Notary</h3>
+                    <p>Fullstack Developer</p>
+                    <div class="recognition-meta">
+                        <span>Issued by InfoStrategic</span>
+                        <span>October 19, 2022</span>
+                    </div>
                 </div>
             </div>
+            <a class="cert-link" href="certificates/electronic-notary.pdf" target="_blank" rel="noopener">View Certificate <svg class="cert-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
         </article>
     </div>
 </section>
@@ -630,20 +751,18 @@ footer .container {
         <strong>Ehab Shaker</strong><br>
         Senior .NET Backend Engineer | Technical Team Lead
     </p>
-    <p>
-        LinkedIn:
+    <p class="contact-row"><span class="contact-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v2a6 6 0 0 1 2-2z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span><span>LinkedIn:
         <a href="https://www.linkedin.com/in/ehab-shaker/" target="_blank" rel="noopener">
             linkedin.com/in/ehab-shaker
-        </a>
+        </a></span>
     </p>
-    <p>
-        Email:
-        <a href="mailto:ehab-shaker319@outlook.com">ehab-shaker319@outlook.com</a>
+    <p class="contact-row"><span class="contact-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span>Email:
+        <a href="mailto:ehab-shaker319@outlook.com">ehab-shaker319@outlook.com</a></span>
     </p>
-    <p>Location: Tartous, Syria</p>
+    <p class="contact-row"><span class="contact-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span>Location: Tartous, Syria</span></p>
 
     <div class="rule"></div>
-    <div class="section-label">Confidentiality</div>
+    <div class="section-label label-icon"><span class="label-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>Confidentiality</div>
     <p>
 Project information is presented at a professional level while respecting client confidentiality and organizational policies. No source code, credentials, or confidential internal system details are disclosed.
     </p>
@@ -657,5 +776,24 @@ Project information is presented at a professional level while respecting client
     <a href="#top" style="color:white">Back to top ↑</a>
 </div>
 </footer>
+
+<script>
+(function(){
+ var nav=document.querySelector('nav'), prog=document.getElementById('progress');
+ function onScroll(){ var y=window.scrollY||0; if(nav) nav.classList.toggle('scrolled', y>10);
+  var h=document.documentElement.scrollHeight-innerHeight; if(prog&&h>0) prog.style.width=(y/h*100)+'%'; }
+ addEventListener('scroll', onScroll, {passive:true}); onScroll();
+ var secs=document.querySelectorAll('main section[id]');
+ var links={}; document.querySelectorAll('nav a').forEach(function(a){links[a.getAttribute('href')]=a;});
+ if('IntersectionObserver' in window){
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){
+   document.querySelectorAll('nav a.active').forEach(function(x){x.classList.remove('active');});
+   var l=links['#'+e.target.id]; if(l) l.classList.add('active'); }});},{rootMargin:'-30% 0px -60% 0px'});
+  secs.forEach(function(s){so.observe(s);});
+  var ro=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('visible'); ro.unobserve(e.target);} });},{threshold:.08});
+  document.querySelectorAll('.panel,.tile').forEach(function(el){el.classList.add('reveal'); ro.observe(el);});
+ } else { document.querySelectorAll('.panel').forEach(function(el){el.classList.add('visible');}); }
+})();
+</script>
 </body>
 </html>
